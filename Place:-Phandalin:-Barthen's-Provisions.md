@@ -1,4 +1,4 @@
-Barthen's is the biggest trading post in Phandalin. Its shelves stock most ordinary goods and supplies, including backpacks, bedrolls, rope, and rations. The place is open from sunup to sundown. Barthen's does not stock weapons or armor, but characters can purchase other adventuring gear here, with the exception of items that cost more than 25 gp. Characters in need of weapons or armor are directed to the Lionshield Coster.
+Barthen's is the biggest trading post in Phandalin. Its shelves stock most ordinary goods and supplies, including backpacks, bedrolls, rope, and rations. The place is open from sunup to sundown. Barthen's does not stock weapons or armor, but characters can purchase other [[adventuring gear|Charts:-Adventuring-Gear]] here, with the exception of items that cost more than 25 gp. Characters in need of weapons or armor are directed to the Lionshield Coster.
 
 The proprietor is Elmar Barthen, a lean and balding human male shopkeeper of fifty years with a kindly manner. He employs a couple young clerks (Ander and Thistle) who help load and unload wagons, and who wait on customers when Barthen isn't around.
 
