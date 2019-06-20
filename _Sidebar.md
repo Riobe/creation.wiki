@@ -5,3 +5,4 @@
 * [Sessions](https://github.com/Riobe/creation/wiki#sessions)
 * [[Places|Places]]
 * [[Characters|Characters]]
+* [[Charts|Charts]]
