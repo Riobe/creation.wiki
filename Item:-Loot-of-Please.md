@@ -6,3 +6,5 @@ The lute has 3 charges. As an action on your turn, you may spend a charge to pla
 
 The lute regains 3 expended charge daily at dawn. If you expend the lute’s last charge, roll a d20. On a 1, the lute crumbles into ashes and is destroyed.
 
+### See Also:
+* [On Homebrewery](https://homebrewery.naturalcrit.com/share/BJQHucuyB)
