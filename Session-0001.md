@@ -57,7 +57,7 @@
   * [[The Drab Ape Tavern|Place-Neverwinter-DrabApeTaven]]
 * [[Triboar Trail|Place-TriboarTrail]]
 * [[Phandalin|Place-Phandalin]]
-  * [[Barthen's Provisions|Place-Phandalin-BarthensProvisions]]
+  * [[Barthen's Provisions|Place:-Phandalin:-Barthen's-Provisions]]
   * [[Smithy|Place-Phandalin-Smithy]]
   * [[Townsmaster's Hall|Place-Phandalin-TownmastersHall]]
   * [[Stonehill Inn|Place-Phandalin-StonehillInn]]
