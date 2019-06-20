@@ -7,4 +7,4 @@
 **Sub-Class**: Beast Conclave  
 **Gender**: Male  
 **Background**: Outlander  
-**Companion**: [[Nasha|Nasha]]
+**Companion**: [[Nasha|Character: Nasha]]
