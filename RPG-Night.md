@@ -1,5 +1,3 @@
-# RPG Night
-
 ## Players
 * [[Ascian|Player: Ascian]]
 * [[Charles|Player: Charles]]
