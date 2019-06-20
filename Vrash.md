@@ -6,4 +6,5 @@
 **Class**: Ranger  
 **Sub-Class**: Beast Conclave  
 **Gender**: Male  
-**Background**: Outlander
+**Background**: Outlander  
+**Companion**: [[Nasha|Nasha]]
