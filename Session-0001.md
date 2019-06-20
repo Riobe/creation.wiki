@@ -37,6 +37,7 @@
 * Vrash hides Nasha in the wagon before heading in.
 
 ### In Phandalin
+* Charles asked the guard around to get the lay of the land. The guard told them where the Stonehill Inn, Barthen's Provisions, Smithy, and Townmaster's Hall were.
 * Ascian and Charles went to the Stonehill Inn and met Tolben Stonehill (the proprietor) and his wife Trilena Stonehill.
   * Tolben was a bit taken aback by a drow, but got over it quickly when Charles didn't attack. Though Charles gave him a bit of a snap first.
   * Tilena told them "Thel Dendrar, a woodcarver in town, stood up the Redbrands a tenday ago when they came by his shop and leered at his wife. The ruffians murdered him. Several townsfolk saw it happen. The Redbrands grabbed his body, and now his wife, daughter and son have gone missing too."
@@ -45,15 +46,18 @@
 **And with that...**
 
 ## NPCs
-* [[Gundren Rockseeker|GundrenRockseeker]]
-* [[Sildar Hallwinter|SildarHallwinter]]
-* [[Tolben Stonehill|TolbenStonehill]]
-* [[Trilena Stonehill|TrilenaStonehill]]
-* [[Thel Dendrar|ThelDendrar]] (_Dead_)
+* [[Gundren Rockseeker|Character-GundrenRockseeker]]
+* [[Sildar Hallwinter|Character-SildarHallwinter]]
+* [[Tolben Stonehill|Character-TolbenStonehill]]
+* [[Trilena Stonehill|Character-TrilenaStonehill]]
+* [[Thel Dendrar|Character-ThelDendrar]] (_Dead_)
 
 ## Places
 * [Neverwinter](https://forgottenrealms.fandom.com/wiki/Neverwinter)
-* [[The Drab Ape Tavern|DrabApeTaven]]
-* [[Phandalin|Phandalin]]
-* [[Triboar Trail|TriboarTrail]]
-* [[Stonehill Inn|StonehillInn]]
+  * [[The Drab Ape Tavern|Place-Neverwinter-DrabApeTaven]]
+* [[Triboar Trail|Place-TriboarTrail]]
+* [[Phandalin|Place-Phandalin]]
+  * [[Barthen's Provisions|Place-Phandalin-BarthensProvisions]]
+  * [[Smithy|Place-Phandalin-Smithy]]
+  * [[Townsmaster's Hall|Place-Phandalin-TownmastersHall]]
+  * [[Stonehill Inn|Place-Phandalin-StonehillInn]]
