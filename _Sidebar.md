@@ -3,6 +3,7 @@
 # Categories
 * [Players](https://github.com/Riobe/creation/wiki#players)
 * [Sessions](https://github.com/Riobe/creation/wiki#sessions)
-* [[Places|Places]]
-* [[Characters|Characters]]
-* [[Charts|Charts]]
+* [[Places]]
+* [[Characters]]
+* [[Charts]]
+* [[Items]]
