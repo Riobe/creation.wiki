@@ -1,9 +1,9 @@
 # RPG Night
 
 ## Players
-* [[Ascian|Ascian]]
-* [[Charles|Charles]]
-* [[Vrash|Vrash]]
+* [[Ascian|Player: Ascian]]
+* [[Charles|Player: Charles]]
+* [[Vrash|Player: Vrash]]
 
 ## [[Lore|Category-Lore]]
 
