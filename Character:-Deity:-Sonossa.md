@@ -4,4 +4,4 @@
 
 ## General
 
-Deity of the island that [[Vrash|Player: Vrash]] and [[Nasha:Character: Nasha]] grew up on. Domain is a nature focus of balance and only encompasses her island. Gives power to Vrash, her only follower.
+Deity of the island that [[Vrash|Player: Vrash]] and [[Nasha|Character: Nasha]] grew up on. Domain is a nature focus of balance and only encompasses her island. Gives power to Vrash, her only follower.
