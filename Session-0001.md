@@ -46,18 +46,18 @@
 **And with that...**
 
 ## NPCs
-* [[Gundren Rockseeker|Character-GundrenRockseeker]]
-* [[Sildar Hallwinter|Character-SildarHallwinter]]
-* [[Tolben Stonehill|Character-TolbenStonehill]]
-* [[Trilena Stonehill|Character-TrilenaStonehill]]
-* [[Thel Dendrar|Character-ThelDendrar]] (_Dead_)
+* [[Gundren Rockseeker|Character:-GundrenRockseeker]]
+* [[Sildar Hallwinter|Character:-SildarHallwinter]]
+* [[Tolben Stonehill|Character:-TolbenStonehill]]
+* [[Trilena Stonehill|Character:-TrilenaStonehill]]
+* [[Thel Dendrar|Character:-ThelDendrar]] (_Dead_)
 
 ## Places
 * [Neverwinter](https://forgottenrealms.fandom.com/wiki/Neverwinter)
-  * [[The Drab Ape Tavern|Place-Neverwinter-DrabApeTaven]]
-* [[Triboar Trail|Place-TriboarTrail]]
-* [[Phandalin|Place-Phandalin]]
+  * [[The Drab Ape Tavern|Place:-Neverwinter:-DrabApeTaven]]
+* [[Triboar Trail|Place:-TriboarTrail]]
+* [[Phandalin|Place:-Phandalin]]
   * [[Barthen's Provisions|Place:-Phandalin:-Barthen's-Provisions]]
-  * [[Smithy|Place-Phandalin-Smithy]]
-  * [[Townsmaster's Hall|Place-Phandalin-TownmastersHall]]
-  * [[Stonehill Inn|Place-Phandalin-StonehillInn]]
+  * [[Smithy|Place:-Phandalin:-Smithy]]
+  * [[Townsmaster's Hall|Place:-Phandalin:-TownmastersHall]]
+  * [[Stonehill Inn|Place:-Phandalin:-StonehillInn]]
