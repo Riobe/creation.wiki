@@ -5,7 +5,7 @@
 * Chad ([[Ascian|Player: Ascian]])
 * Charlie ([[Charles|Player: Charles]])
 * Justin ([[Vrash|Player: Vrash]])
-  * [[Character: Nasha]]
+  * [[Nasha|Character: Nasha]]
 
 ## Events
 
