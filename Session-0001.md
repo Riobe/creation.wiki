@@ -12,7 +12,7 @@
 ### Leaving Neverwinter
 * Gundren Rockseeker introduced the party before leaving.
   * Sildar Hallwinter was with him and saw the party.
-* In Neverwinter Vrash|Vrash peed in the The Drab Ape Tavern and tore a hole in the roof.
+* In Neverwinter Vrash peed in the The Drab Ape Tavern and tore a hole in the roof.
   * The staff there will freak out if they see Vrash again and demand payment.
 * Neverwinter guards were about to attack until Charles talked them down offering to just have them leave.
 
